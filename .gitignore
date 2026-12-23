@@ -1,0 +1,48 @@
+# 密钥与环境
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+
+# 数据与运行产物
+*.db
+*.sqlite3
+chroma/
+data/generated/
+traces/
+eval_results/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# WorkBuddy / 浏览器工具的本地产物（不属于项目源码）
+.workbuddy/
+.playwright-cli/
+*.miora
+after-reload.yaml
+
+# 运行日志与调试产物
+*.log
+data/*.txt
+data/*.png
+*.db.bak*
+
+# Next.js / TypeScript 生成物
+next-env.d.ts
+*.tsbuildinfo

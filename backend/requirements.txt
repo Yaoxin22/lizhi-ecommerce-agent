@@ -1,0 +1,11 @@
+langgraph>=0.2.50
+langchain-openai>=0.3.0
+langchain-core>=0.3.0
+python-dotenv>=1.0.1
+jieba>=0.42.1
+rank-bm25>=0.2.2
+rich>=13.9.0
+
+# P3 Web 服务（FastAPI + SSE），只在跑 app.server 时需要
+fastapi>=0.115.0
+uvicorn>=0.30.0
